@@ -1,560 +1,149 @@
-
-
 <!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes, viewport-fit=cover">
-    <title>MUEEN ISLAM · Restaurant Operations Executive · Resume 2026</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>About the Developer</title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800&family=Rajdhani:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--c:#5ef2ff;color-scheme:dark}
+*{box-sizing:border-box;margin:0}
+body{background:#050b16;color:#e8faff;font:500 18px/1.5 Rajdhani,"Segoe UI",sans-serif;letter-spacing:.03em}
+h1,h2,h3{font-family:Orbitron,Rajdhani,sans-serif;text-shadow:0 0 12px var(--c);letter-spacing:.08em}
+h1{font-size:clamp(1.6rem,4vw,2.8rem)}h2{font-size:1.35rem}h3{font-size:1rem;margin:14px 0 8px;color:var(--c)}
+header,.skills{display:flex;gap:24px;align-items:center;justify-content:center;flex-wrap:wrap;padding:28px 20px;border-bottom:1px solid var(--c)}
+.skills{display:block;text-align:center;border:0}
+#photo{width:130px;height:130px;border-radius:50%;object-fit:cover;border:2px solid var(--c);box-shadow:0 0 24px var(--c)}
+.split{display:grid;grid-template-columns:repeat(3,1fr)}
+.col{position:relative;overflow:hidden;min-height:max(100vh,640px);display:flex;flex-direction:column;justify-content:flex-end;padding:14px;border-right:1px solid var(--c)}
+.bg canvas{position:absolute;inset:0;width:100%;height:100%}
+.ksa{background:#07261a;justify-content:space-between}
+.ksa canvas{width:100%;aspect-ratio:4/3;margin-top:20px}
+.panel{position:relative;background:rgba(5,11,22,.86);border:1px solid var(--c);box-shadow:0 0 18px rgba(94,242,255,.45);padding:18px;clip-path:polygon(18px 0,100% 0,100% calc(100% - 18px),calc(100% - 18px) 100%,0 100%,0 18px)}
+ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.skills ul{justify-content:center}
+li{border:1px solid var(--c);padding:3px 12px;background:rgba(94,242,255,.08)}
+@media(max-width:760px){.split{grid-template-columns:1fr}.col{min-height:520px}}
+header{padding:16px 20px;text-align:center}
+.tag{font:600 clamp(1rem,2.4vw,1.5rem) Orbitron,sans-serif;color:var(--c)}
+.col{min-height:max(calc(100vh - 165px),600px)}
+.bg{justify-content:space-between}
+.big{position:relative;text-align:center;margin:auto 0;padding:18px 6px;background:radial-gradient(closest-side,rgba(5,11,22,.85),rgba(5,11,22,.6) 70%,transparent)}
+.big h2{font-size:clamp(1.5rem,3.6vw,3.2rem);text-transform:uppercase;color:#fff;margin-bottom:10px}
+.big p{font:800 clamp(1rem,1.8vw,1.6rem)/1.7 Orbitron,sans-serif;color:#fff;text-shadow:0 2px 4px #000,0 0 14px var(--c)}
+.wave span{display:inline-block;white-space:pre;animation:bob 1.8s ease-in-out infinite alternate}
+@keyframes bob{from{transform:translateY(-4px)}to{transform:translateY(4px)}}
 
-        :root {
-            --primary: #0f2b3d;
-            --primary-dark: #0a1e2c;
-            --accent: #c17b3c;
-            --accent-glow: #e6a257;
-            --text-light: #f0f4f8;
-            --text-muted: #a0b8ce;
-            --bg-glass: rgba(15, 43, 61, 0.68);
-            --border-glow: rgba(193, 123, 60, 0.4);
-            --card-bg: rgba(10, 30, 44, 0.75);
-        }
-
-        body {
-            font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
-            background: linear-gradient(145deg, #0a1620 0%, #07121c 100%);
-            min-height: 100vh;
-            padding: 24px 20px;
-            color: var(--text-light);
-        }
-
-        /* responsive container - uses full width on all devices */
-        .resume-container {
-            max-width: 1400px;
-            margin: 0 auto;
-            width: 100%;
-        }
-
-        /* main grid: responsive layout with auto columns */
-        .resume-grid {
-            display: grid;
-            grid-template-columns: 1fr;
-            gap: 24px;
-        }
-
-        /* tablet and desktop: two column layout */
-        @media (min-width: 768px) {
-            body {
-                padding: 32px 40px;
-            }
-            .resume-grid {
-                grid-template-columns: 360px 1fr;
-                gap: 32px;
-            }
-        }
-
-        @media (min-width: 1200px) {
-            body {
-                padding: 48px 60px;
-            }
-            .resume-grid {
-                gap: 40px;
-            }
-        }
-
-        /* for very wide screens, add extra padding */
-        @media (min-width: 1600px) {
-            .resume-container {
-                max-width: 1600px;
-            }
-        }
-
-        /* sidebar styling - professional dark glass */
-        .sidebar {
-            background: var(--bg-glass);
-            backdrop-filter: blur(12px);
-            border-radius: 32px;
-            border: 1px solid var(--border-glow);
-            overflow: hidden;
-            padding: 28px 24px;
-            box-shadow: 0 20px 35px -12px rgba(0,0,0,0.5);
-            transition: all 0.2s;
-            height: fit-content;
-        }
-
-        .profile-photo {
-            text-align: center;
-            margin-bottom: 28px;
-        }
-        .profile-img-wrapper {
-            width: 140px;
-            height: 140px;
-            margin: 0 auto 16px;
-            border-radius: 50%;
-            background: linear-gradient(135deg, var(--accent), #8b5a2b);
-            padding: 3px;
-            box-shadow: 0 8px 25px rgba(193,123,60,0.3);
-        }
-        .profile-img {
-            width: 100%;
-            height: 100%;
-            border-radius: 50%;
-            object-fit: cover;
-            background: var(--primary-dark);
-            border: 2px solid #1f4a62;
-        }
-        /* placeholder if image missing */
-        .profile-img[src=""] {
-            background: linear-gradient(145deg, #2c5775, #12334a);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 3rem;
-            color: var(--accent);
-        }
-        .profile-img[src=""]::after {
-            content: "👨‍💼";
-        }
-        .sidebar-name {
-            font-size: 1.8rem;
-            font-weight: 800;
-            letter-spacing: -0.5px;
-            background: linear-gradient(135deg, #ffffff, var(--accent-glow));
-            -webkit-background-clip: text;
-            background-clip: text;
-            color: transparent;
-            margin-bottom: 6px;
-        }
-        .sidebar-title {
-            color: var(--accent);
-            font-weight: 600;
-            font-size: 0.9rem;
-            letter-spacing: 1px;
-            margin-bottom: 20px;
-            border-bottom: 1px dashed rgba(193,123,60,0.4);
-            display: inline-block;
-            padding-bottom: 5px;
-        }
-
-        .info-row {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            margin-bottom: 16px;
-            font-size: 0.85rem;
-            color: var(--text-muted);
-            flex-wrap: wrap;
-        }
-        .info-row i {
-            width: 28px;
-            color: var(--accent);
-            font-size: 1rem;
-        }
-        .visa-badge {
-            background: #1e4a5f;
-            padding: 6px 12px;
-            border-radius: 40px;
-            font-size: 0.7rem;
-            font-weight: 600;
-            color: #ffd9a5;
-            margin-top: 8px;
-            display: inline-block;
-        }
-
-        /* core skills pills */
-        .skill-section {
-            margin-top: 28px;
-        }
-        .section-head {
-            font-weight: 700;
-            font-size: 1rem;
-            letter-spacing: 1px;
-            margin-bottom: 16px;
-            color: var(--accent);
-            border-left: 3px solid var(--accent);
-            padding-left: 12px;
-            text-transform: uppercase;
-        }
-        .skills-pills {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 8px;
-        }
-        .pill {
-            background: rgba(193, 123, 60, 0.15);
-            border: 1px solid rgba(193, 123, 60, 0.4);
-            padding: 6px 14px;
-            border-radius: 40px;
-            font-size: 0.7rem;
-            font-weight: 500;
-            color: #f0dbbc;
-        }
-
-        /* main content cards */
-        .main-content {
-            display: flex;
-            flex-direction: column;
-            gap: 28px;
-        }
-        .card {
-            background: var(--card-bg);
-            backdrop-filter: blur(10px);
-            border-radius: 28px;
-            border: 1px solid rgba(193,123,60,0.25);
-            padding: 24px 28px;
-            transition: 0.2s;
-        }
-        .card-header {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            margin-bottom: 20px;
-            border-bottom: 1px solid rgba(193,123,60,0.3);
-            padding-bottom: 12px;
-        }
-        .card-header i {
-            font-size: 1.5rem;
-            color: var(--accent);
-        }
-        .card-header h2 {
-            font-size: 1.3rem;
-            font-weight: 700;
-            letter-spacing: -0.3px;
-        }
-
-        .exp-item {
-            margin-bottom: 28px;
-        }
-        .exp-title {
-            font-weight: 800;
-            font-size: 1.05rem;
-            color: var(--accent-glow);
-        }
-        .exp-company {
-            font-weight: 600;
-            font-size: 0.85rem;
-            color: #90b8db;
-            margin: 4px 0 8px;
-        }
-        .exp-date {
-            font-size: 0.7rem;
-            color: var(--text-muted);
-            margin-bottom: 10px;
-            display: inline-block;
-            background: rgba(0,0,0,0.3);
-            padding: 2px 12px;
-            border-radius: 30px;
-        }
-        .exp-list {
-            list-style: none;
-            padding-left: 0;
-        }
-        .exp-list li {
-            font-size: 0.85rem;
-            margin-bottom: 8px;
-            padding-left: 20px;
-            position: relative;
-            line-height: 1.4;
-            color: #d4e2f0;
-        }
-        .exp-list li::before {
-            content: "▹";
-            position: absolute;
-            left: 0;
-            color: var(--accent);
-        }
-
-        .accomplishment-tag {
-            background: linear-gradient(95deg, #1d4e33, #0f3a2a);
-            border-left: 3px solid var(--accent);
-            padding: 12px 18px;
-            border-radius: 18px;
-            margin: 12px 0;
-        }
-
-        /* sadwap system highlight */
-        .tech-system {
-            background: #0a202e;
-            border-radius: 24px;
-            padding: 18px;
-            margin-top: 16px;
-            border: 1px solid #c17b3c55;
-        }
-        .badge-sadwap {
-            background: var(--accent);
-            color: #0a1e2c;
-            font-weight: 800;
-            padding: 2px 12px;
-            border-radius: 30px;
-            font-size: 0.7rem;
-        }
-
-        /* responsive adjustments for very small phones */
-        @media (max-width: 480px) {
-            body {
-                padding: 12px;
-            }
-            .card {
-                padding: 18px;
-            }
-            .sidebar {
-                padding: 20px;
-            }
-            .sidebar-name {
-                font-size: 1.5rem;
-            }
-        }
-
-        /* animations */
-        .card, .sidebar {
-            transition: transform 0.2s, box-shadow 0.2s;
-        }
-        .card:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 12px 28px rgba(0,0,0,0.3);
-            border-color: rgba(193,123,60,0.5);
-        }
-    </style>
-</head>
-<body>
-<div class="resume-container">
-    <div class="resume-grid">
-        <!-- LEFT SIDEBAR -->
-        <aside class="sidebar">
-            <div class="profile-photo">
-                <div class="profile-img-wrapper">
-                    <img class="profile-img" id="profileImg" src="" alt="Mueen Islam">
-                </div>
-                <div class="sidebar-name">MUEEN ISLAM</div>
-                <div class="sidebar-title">Restaurant Manager · Operations Executive</div>
-            </div>
-
-            <div class="info-row"><i class="fas fa-map-marker-alt"></i> <span>Abha, KSA | Open to UAE / GCC</span></div>
-            <div class="info-row"><i class="fas fa-phone-alt"></i> <span>+966 567 349 124</span></div>
-            <div class="info-row"><i class="fas fa-envelope"></i> <span>moinanrao2@gmail.com</span></div>
-            <div class="info-row"><i class="fas fa-passport"></i> <span>Visa: Transferable Iqama</span></div>
-            <div class="info-row"><i class="fas fa-calendar-alt"></i> <span>Notice Period: 2 months (Last day: July 12)</span></div>
-            <div class="info-row"><i class="fas fa-car"></i> <span>Driving License: Indian License</span></div>
-            <div class="visa-badge"><i class="fas fa-briefcase"></i> Immediate availability post July 12 · Open to relocate</div>
-
-            <div class="skill-section">
-                <div class="section-head"><i class="fas fa-cog me-2"></i> CORE COMPETENCIES</div>
-                <div class="skills-pills">
-                    <span class="pill">Operations Management</span><span class="pill">P&L; & Cost Control</span>
-                    <span class="pill">Inventory Optimization</span><span class="pill">Team Leadership</span>
-                    <span class="pill">HACCP & Food Safety</span><span class="pill">Customer Experience</span>
-                    <span class="pill">Staff Training & Development</span><span class="pill">SOP Compliance</span>
-                    <span class="pill">Waste Reduction (15%+)</span><span class="pill">Shift Scheduling</span>
-                </div>
-            </div>
-
-            <div class="skill-section">
-                <div class="section-head"><i class="fas fa-microchip"></i> TECHNICAL TOOLS</div>
-                <div class="skills-pills">
-                    <span class="pill">SADWAP System (Proprietary)</span><span class="pill">POS/KDS</span>
-                    <span class="pill">Inventory Backups</span><span class="pill">MS Office</span>
-                    <span class="pill">C, C++, HTML/CSS</span><span class="pill">JavaScript</span>
-                </div>
-            </div>
-
-            <div class="skill-section">
-                <div class="section-head"><i class="fas fa-language"></i> LANGUAGES</div>
-                <div class="skills-pills">
-                    <span class="pill">English (Fluent)</span><span class="pill">Arabic (Conversational)</span>
-                    <span class="pill">Hindi/Urdu (Native)</span>
-                </div>
-            </div>
-
-            <div class="skill-section">
-                <div class="section-head"><i class="fas fa-certificate"></i> CERTIFICATIONS</div>
-                <div class="skills-pills">
-                    <span class="pill">Food Safety Certified</span><span class="pill">CPR & First Aid</span>
-                    <span class="pill">HACCP Certification</span><span class="pill">Effective Shift Management</span>
-                    <span class="pill">Restaurant Certified Trainer</span><span class="pill">Diploma in Hospitality Management</span>
-                </div>
-            </div>
-        </aside>
-
-        <!-- RIGHT MAIN CONTENT -->
-        <div class="main-content">
-            <!-- Profile Summary Card -->
-            <div class="card">
-                <div class="card-header">
-                    <i class="fas fa-user-astronaut"></i>
-                    <h2>Executive Profile</h2>
-                </div>
-                <p style="line-height:1.5; color:#cfdfef;">Restaurant Operations Professional with <strong>8+ years of Quick Service Restaurant (QSR)</strong> and casual dining experience. Currently serving as <strong>Acting Restaurant Manager</strong> handling full operational responsibility including P&L;, team leadership, inventory control, cost management, and customer experience. Consistently achieved high audit scores and food safety ratings. Seeking mid- to senior-level roles in <strong>KSA, UAE, or wider GCC</strong>. Available for new role after <strong>July 12</strong>.</p>
-                <div class="accomplishment-tag" style="margin-top:16px;">
-                    <i class="fas fa-chart-line"></i> <strong>Key Achievement:</strong> Reduced food waste by 15% · Double Platinum Audit Award · Top Food Safety Ratings
-                </div>
-            </div>
-
-            <!-- Professional Experience -->
-            <div class="card">
-                <div class="card-header">
-                    <i class="fas fa-briefcase"></i>
-                    <h2>Professional Experience</h2>
-                </div>
-
-                <div class="exp-item">
-                    <div class="exp-title">Acting Restaurant Manager</div>
-                    <div class="exp-company"><i class="fas fa-store"></i> KUDU · Riyadh/Abha, KSA | 2024 – Present</div>
-                    <span class="exp-date">Current Role</span>
-                    <ul class="exp-list">
-                        <li>Managing daily sales volumes of SAR 6,000+ per day, leading team of 10–15 crew members.</li>
-                        <li>Reduced food waste by 15% through improved inventory tracking and portion control system.</li>
-                        <li>Full P&L; responsibility: food cost, labor cost, operating expenses.</li>
-                        <li>Conduct daily briefings, shift handovers, performance reviews, and HACCP compliance.</li>
-                        <li>Developed and implemented <strong>SADWAP system</strong> for centralized operations management.</li>
-                        <li>Recruit, onboard, and train staff on brand standards, cash reconciliation, and end-of-day reporting.</li>
-                    </ul>
-                </div>
-
-                <div class="exp-item">
-                    <div class="exp-title">Shift Manager</div>
-                    <div class="exp-company"><i class="fas fa-hamburger"></i> AMERICANA · KSA | 2022 – 2024</div>
-                    <span class="exp-date">Leading QSR Operator</span>
-                    <ul class="exp-list">
-                        <li>Managed end-to-end QSR operations, service quality, speed of service targets.</li>
-                        <li>Supervised 8–12 team members per shift, scheduling, break management, and training.</li>
-                        <li>Monitored food preparation & storage to maintain HACCP standards, daily inventory checks.</li>
-                        <li>Cash management, POS reconciliation, and consistent high scores in internal brand audits.</li>
-                        <li>Assisted store manager in monthly P&L; review and cost control initiatives.</li>
-                    </ul>
-                </div>
-
-                <div class="exp-item">
-                    <div class="exp-title">Assistant Manager</div>
-                    <div class="exp-company"><i class="fas fa-utensils"></i> GRAND MAMTA · KSA | 2018 – 2022</div>
-                    <span class="exp-date">Casual Dining / QSR</span>
-                    <ul class="exp-list">
-                        <li>Oversaw daily operations, conducted internal audits for quality, hygiene, service standards.</li>
-                        <li>Prepared sales reports, inventory usage, staff attendance logs, and managed opening/closing.</li>
-                        <li>Supervised 6–8 staff, menu planning, promotions, and customer feedback implementation.</li>
-                        <li>Ensured municipal food safety regulations and seamless kitchen-FOH coordination.</li>
-                    </ul>
-                </div>
-            </div>
-
-            <!-- SADWAP System + Education row merged -->
-            <div class="card">
-                <div class="card-header">
-                    <i class="fas fa-microchip"></i>
-                    <h2>SADWAP · Operations Intelligence System</h2>
-                </div>
-                <div class="tech-system">
-                    <span class="badge-sadwap"><i class="fas fa-crown"></i> Proprietary</span>
-                    <p style="margin-top:12px;"><strong>Centralized restaurant ops management platform</strong> — developed and implemented to automate key tasks:</p>
-                    <div style="display:flex; flex-wrap:wrap; gap:12px; margin:14px 0;">
-                        <span class="pill"><i class="fas fa-chart-simple"></i> Sales vs Targets</span>
-                        <span class="pill"><i class="fas fa-clipboard-list"></i> Audit & HACCP</span>
-                        <span class="pill"><i class="fas fa-truck"></i> Delivery coordination</span>
-                        <span class="pill"><i class="fas fa-trash-alt"></i> Waste/ Spoilage alerts</span>
-                        <span class="pill"><i class="fas fa-clock"></i> Attendance/Overtime</span>
-                        <span class="pill"><i class="fas fa-chart-line"></i> KPI dashboards</span>
-                        <span class="pill"><i class="fas fa-calendar-week"></i> Ordering Scheduler</span>
-                        <span class="pill"><i class="fas fa-cloud-upload-alt"></i> Inventory Backup Cloud</span>
-                    </div>
-                    <p style="font-size:0.8rem;"><i class="fas fa-check-circle" style="color:var(--accent);"></i> Advanced: SOP quick access, training calendars, expiration tracker, & automated ordering schedules.</p>
-                </div>
-            </div>
-
-            <!-- Accomplishments & Education combined grid style -->
-            <div class="card">
-                <div class="card-header">
-                    <i class="fas fa-trophy"></i>
-                    <h2>Accomplishments & Awards</h2>
-                </div>
-                <ul class="exp-list" style="margin-bottom:16px;">
-                    <li><strong>Double Platinum Audit Award</strong> – Exceptional operational and food safety standards.</li>
-                    <li><strong>Excellent Food Safety Ratings</strong> – Consecutive top scores in all HACCP and municipal inspections.</li>
-                    <li><strong>Top Cash & Inventory Scores</strong> – Highest accuracy across multiple stores.</li>
-                    <li><strong>15% Waste Reduction</strong> – Implemented portion control and inventory system at KUDU.</li>
-                    <li><strong>Consistent Sales Growth</strong> – Exceeded daily sales targets across all roles.</li>
-                </ul>
-                <div class="section-head" style="margin-top:8px;"><i class="fas fa-graduation-cap"></i> Education</div>
-                <div style="background:#0a1e2c; border-radius:20px; padding:16px; margin-top:8px;">
-                    <strong>Kashmir University, Srinagar (2013)</strong><br>
-                    Bachelor of Science: Computer Applications<br>
-                    <span style="font-size:0.8rem; color:#b8cef0;">Programming: C, C++, HTML, CSS, JavaScript, PHP, WordPress · AI fundamentals · DBMS · Digital Electronics · Mathematics.</span>
-                </div>
-            </div>
-
-            <!-- Extra: Martial Arts + Human Interface (preserved from earlier vibe but formatted) -->
-            <div class="card">
-                <div class="card-header">
-                    <i class="fas fa-fist-raised"></i>
-                    <h2>Leadership & Training Edge</h2>
-                </div>
-                <div class="skills-pills" style="margin-bottom:10px;">
-                    <span class="pill">Jeet Kune Do (2nd Degree Black Belt)</span>
-                    <span class="pill">National Medalist · Martial Arts</span>
-                    <span class="pill">Krav Maga Instructor</span>
-                    <span class="pill">Strategic Documentation</span>
-                </div>
-                <p style="font-size:0.85rem; margin-top:12px;"><i class="fas fa-heart" style="color:#c17b3c;"></i> Core philosophy: discipline, operational excellence, & team empowerment.</p>
-            </div>
-        </div>
-    </div>
-</div>
-
+.col{justify-content:flex-start;background:linear-gradient(#123a63,#050b16 70%)}
+.col canvas{position:relative;inset:auto;width:100%;height:auto;aspect-ratio:4/3;margin:0}
+.big{margin:10px 0 auto}
+.col.bg{justify-content:space-between}
+.col.bg canvas{position:absolute;inset:0;width:100%;height:100%;aspect-ratio:auto}
+.col.bg .big{margin:auto 0}
+.paused .wave span{animation-play-state:paused}
+#pause{position:fixed;right:12px;bottom:12px;z-index:5;font:600 13px Orbitron,sans-serif;color:var(--c);background:#050b16;border:1px solid var(--c);padding:8px 12px;cursor:pointer}
+</style><style>
+.hob{padding:30px 16px 70px;text-align:center;border-top:1px solid var(--c)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin-top:16px}
+.cards article{position:relative;overflow:hidden;min-height:360px;padding:18px;border:1px solid var(--c);box-shadow:0 0 18px rgba(94,242,255,.35);background:linear-gradient(160deg,#0d2342,#050b16)}
+.cards h3,.cards ul,.shelf,.fighter,.globe{position:relative}
+.cards ul{justify-content:center}
+.ghost{position:absolute;left:0;bottom:30%;white-space:nowrap;font:800 3.4rem Orbitron,sans-serif;color:rgba(94,242,255,.13);animation:drift 14s linear infinite alternate}
+@keyframes drift{from{transform:translateX(5%)}to{transform:translateX(-55%)}}
+.shelf{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:12px}
+.book{height:130px;display:grid;place-items:center;padding:10px 8px 10px 16px;background:var(--h);border-left:8px solid #ffffff55;border-radius:3px 8px 8px 3px;box-shadow:6px 8px 14px #0009;font:600 .82rem/1.5 Orbitron,sans-serif;animation:float 3s var(--d) ease-in-out infinite alternate}
+.fighter,.globe{width:170px;height:170px;display:block;margin:12px auto 20px}
+.leg{transform-origin:52px 68px;animation:kick 1.4s ease-in-out infinite}
+@keyframes kick{0%,25%,100%{transform:rotate(0)}55%,65%{transform:rotate(-80deg)}}
+.mer{transform-origin:50px 50px;animation:spin 6s linear infinite}
+@keyframes spin{0%{transform:scaleX(1)}50%{transform:scaleX(0)}100%{transform:scaleX(-1)}}
+.paused .hob *{animation-play-state:paused}
+</style><style>
+.pic{position:relative;overflow:hidden;height:180px;margin-bottom:12px;border:1px solid var(--c)}
+.pic img{width:100%;height:100%;object-fit:cover;animation:zoom 12s ease-in-out infinite alternate}
+@keyframes zoom{from{transform:scale(1)}to{transform:scale(1.2) translate(-4%,-3%)}}
+</style><style>
+.stage{position:relative;height:220px;margin:12px 0;overflow:hidden;border-radius:8px;background:radial-gradient(circle at 50% 35%,#1b4c7a,#030810 75%)}
+.stage img{width:100%;height:100%;object-fit:cover;animation:zoom 12s ease-in-out infinite alternate}
+.art,.art *{position:absolute;box-sizing:border-box}.art{inset:0}
+.open{left:50%;top:50px;width:240px;height:130px;margin-left:-120px;perspective:600px;transform:rotateX(18deg);transform-style:preserve-3d}
+.open i{top:0;left:50%;width:50%;height:100%;border-radius:2px 8px 8px 2px;background:repeating-linear-gradient(#f4ead2 0 9px,#a8987a 9px 11px);border:8px solid #f4ead2;transform-origin:left}
+.open i:first-child{left:0;border-radius:8px 2px 2px 8px}
+.open .leaf{animation:turn 2.8s ease-in-out infinite;backface-visibility:visible}
+@keyframes turn{0%{transform:rotateY(0)}70%,100%{transform:rotateY(-180deg)}}
+.swing{left:50%;top:0;width:0;height:0;transform-origin:0 0;animation:sway 1s ease-in-out infinite alternate}
+.swing u{left:-2px;width:4px;height:50px;background:#c9d6df}
+.swing s{left:-35px;top:50px;width:70px;height:135px;border-radius:24px;background:linear-gradient(90deg,#4a0d12,#d63a44 45%,#4a0d12);border-top:12px solid #111;border-bottom:12px solid #111}
+@keyframes sway{from{transform:rotate(18deg)}to{transform:rotate(-18deg)}}
+.art em{left:50%;top:115px;width:60px;height:60px;margin:-30px;border:3px solid #5ef2ff;border-radius:50%;animation:hit 2s ease-out infinite}
+@keyframes hit{from{transform:scale(.3);opacity:1}to{transform:scale(3.5);opacity:0}}
+.beam{inset:0;background:conic-gradient(from 150deg at 50% -10%,transparent,#fff5 30deg,transparent 60deg);animation:flick .18s steps(2) infinite}
+@keyframes flick{50%{opacity:.6}}
+.reel{top:20px;left:18%;width:90px;height:90px;border-radius:50%;border:6px solid #c9d6df;background:repeating-conic-gradient(#c9d6df 0 20deg,#101820 20deg 60deg);animation:rot 3s linear infinite}
+.reel.r2{left:auto;right:18%}
+@keyframes rot{to{transform:rotate(360deg)}}
+.strip{bottom:14px;left:0;display:flex;width:800px;animation:run 8s linear infinite}
+.strip b{position:static;flex:0 0 100px;height:70px;display:grid;place-items:center;background:#7d745f;border:8px solid #111;border-width:10px 6px;font:800 1rem Orbitron,sans-serif;color:#fff}
+@keyframes run{to{transform:translateX(-400px)}}
+</style></head><body>
+<header><img id="photo" src="photo.jpg" alt="Developer photo"><div><h1>Your Name</h1><p class="tag">I run restaurant operations and I build software</p></div></header>
+<main class="split">
+<section class="col ksa"><canvas data-src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNjQwIiBoZWlnaHQ9IjQ4MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiBpZD0iZmxhZy1pY29ucy1zYSIgdmlld0JveD0iMCAwIDY0MCA0ODAiPgogIDxkZWZzPgogICAgPGNsaXBQYXRoIGlkPSJzYS1hIj4KICAgICAgPHBhdGggZmlsbC1vcGFjaXR5PSIuNyIgZD0iTS04NS4zIDBoNjgyLjZ2NTEySC04NS4zeiIvPgogICAgPC9jbGlwUGF0aD4KICA8L2RlZnM+CiAgPGcgZmlsbC1ydWxlPSJldmVub2RkIiBjbGlwLXBhdGg9InVybCgjc2EtYSkiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDgwKXNjYWxlKC45Mzc1KSI+CiAgICA8cGF0aCBmaWxsPSIjMTY1ZDMxIiBkPSJNLTEyOCAwaDc2OHY1MTJoLTc2OHoiLz4KICAgIDxwYXRoIGZpbGw9IiNmZmYiIGQ9Ik02NS41IDE0NS4xYy0uOCAxMi0yIDMzIDguMyAzNS4yIDEyLjMgMS4yIDUuNS0yMC44IDEwLTI0LjguOC0yIDIuMy0yIDIuNC41djE4LjdjMCA2IDQgNy44IDcgOSAzLjItLjIgNS40IDAgNi42IDNsMS42IDMyLjNzNy40IDIuMiA3LjgtMTguMWMuMy0xMi0yLjQtMjEuOS0uOC0yNC4yIDAtMi4zIDMtMi40IDUtMS4zIDMuMiAyLjIgNC42IDUgOS42IDQgNy42LTIuMiAxMi4yLTUuOSAxMi4zLTExLjdhNDcgNDcgMCAwIDAtMy41LTE2LjZjLjQtMS0xLjQtMy43LTEtNC43IDEuMyAyLjIgMy40IDIgMy44IDAtMS4zLTQuMi0zLjMtOC4zLTYuNS0xMC0yLjctMi40LTYuNy0yLTggMy0uOCA1LjcgMiAxMi40IDYuMSAxOCAuOSAyLjEgMi4xIDUuNyAxLjYgOC45LTIuMiAxLjMtNC40LjctNi4zLTEuMiAwIDAtNi00LjUtNi01LjYgMS42LTEwLjIuMy0xMS40LS42LTE0LjMtLjYtMy45LTIuNS01LjItNC03LjgtMS41LTEuNi0zLjUtMS42LTQuNSAwLTIuNyA0LjYtMS40IDE0LjUuNSAxOSAxLjQgNC4xIDMuNSA2LjcgMi41IDYuNy0uOCAyLjMtMi41IDEuNy0zLjgtMWE2Ni42IDY2LjYgMCAwIDEtMi4xLTE3LjRjLS41LTQuNi0xLjEtMTQuNC00LjItMTctMS44LTIuNC00LjUtMS4yLTUuNSAxYTgyLjQgODIuNCAwIDAgMCAuMyAxMy40YzIgNy40IDIuNyAxNCAzLjcgMjEuNS4zIDEwLjEtNS44IDQuNC01LjUtLjdhNDUgNDUgMCAwIDAtLjMtMTkuNGMtMS0yLjYtMi4xLTMuMi00LjYtMi44LTEuOSAwLTYuOCA1LjMtOC4yIDE0LjMgMCAwLTEuMiA0LjYtMS43IDguNy0uNyA0LjYtMy43IDgtNS45LS42LTEuOC02LjMtMy0yMS42LTYtMTh6Ii8+CiAgICA8cGF0aCBmaWxsPSIjZmZmIiBkPSJtOTkgMTk0LjItMzIgMTUuNGMuMy03LjMgMTUuMS0yMC40IDI1LjMtMjAuNSA2LjUuMSA0LjkgMi41IDYuNiA1LjF6Ii8+CiAgICA8cGF0aCBmaWxsPSIjZmZmIiBkPSJNOTMuMyAyMDQuMmMtMTYuOCA0My41IDM5LjUgNDkuNiA0NS44IDEuOC42LTIgMy0zLjkgMy40LS43LTEuMyA0My4zLTQzLjYgNDYuMi01MC44IDMyLjZhNDEuOSA0MS45IDAgMCAxLTIuNS0xNC42Yy0xLTguNS01LjUtNS4yLTYuMiAzLjItLjcgNC43LS41IDYtLjUgMTAuNSAyLjIgMzQuMiA1Ni43IDE5LjUgNjUuNi04LjcgNC43LTE1LjYtLjgtMjcuMSAxLjctMjcuMSA1LjQgNS44IDEzIC44IDE0LjctMS4yLjctMSAyLjUtMS43IDMuNy0uNCA0LjIgMyAxMS42IDEuNiAxMy4yLTMuNy45LTUuMyAxLjYtMTAuNyAxLjgtMTYuMi0zLjUgMS02IDEuNy02LjMgMy4ybC0uNyA0LjZjLS4zIDEuNS0zLjIgMS41LTMuNC0uNC0xLjMtNi02LjctNi43LTEwIDIuNS0yLjEgMS44LTYuMSAyLjItNi41LS41LjUtNi4yLTItNy03LTQuMWwtNC44LTM2LjJjMiAwIDQgMS41IDUuOS0uOS0yLTYuNS02LjUtMTkuNy05LTIwLjctMS4xLTEuNC0yLjEtLjUtMy43LS4xLTIuNi44LTUgMy00LjIgNy40IDMgMTguOCA1IDMzLjEgOC4xIDUyIC41IDIuMS0xLjMgNS0zLjcgNC43LTQtMi43LTUtOC4yLTEyLTgtNSAwLTEwLjYgNS41LTExLjMgMTAuNy0uOSA0LjItMS4yIDguNyAwIDEyLjMgMy41IDQuMiA3LjcgMy44IDExLjQgMi45IDMtMS4zIDUuNS00LjMgNi42LTMuNi43LjkuMSAxMC45LTE0LjMgMTguNS04LjcgNC0xNS43IDQuOC0xOS40LTIuMy0yLjMtNC41LjItMjEuNC01LjYtMTcuNSIvPgogICAgPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTE2NSAxNjBjMy4zLTEuMiAxOS4zLTE5LjYgMTkuMy0xOS42bC0yLjQtMmMtLjktLjctLjgtMS41IDAtMi4yIDQtMi40IDIuNy03LjQuNy05LjhhOS43IDkuNyAwIDAgMC04LjcuMWMtMi44IDIuNy0zLjQgNy0xLjIgOS42IDIuMSAxIDQuMiAzLjIgMi44IDQuNC02LjYgNy0yNC41IDE5LjEtMjIuNCAxOS41LjQuNiAxMS41LjYgMTEuOCAwem0tOTcgNjVjLTYgOS42LTYuNSAyMy45LTMuMiAyOC4yIDEuOCAyIDQuNyAyLjkgNi44IDIuMiAzLjgtMS42IDUuNS05LjMgNC42LTEyLTEuMy0yLTIuMy0yLjMtMy42LS43LTIuNiA1LjQtMy43IDEuNy00LTEuM2E3MCA3MCAwIDAgMSAuOC0xNS4yYy43LTQuMiAwLTMtMS40LTEuMm0yNTcuMS0xNS4zYy01LjgtMTIuNi0xMy45LTI1LTE2LjQtMjkuN2E1NTcuNiA1NTcuNiAwIDAgMC0yNC44LTM2Yy02LjItNy40IDEwLjIgMy4xLTItMTEuN2wtOC45LTcuNWMtMi0xLjQtNi44LTQtNy42LjItLjQgMy44LS4yIDUuOC40IDguOS41IDIgMy41IDUuNSA1IDcuNWE1NjUgNTY1IDAgMCAxIDUzLjggODYuNWMyLjYtMS4zIDItMTYuMS41LTE4LjIiLz4KICAgIDxwYXRoIGZpbGw9IiNmZmYiIGQ9Ik0yOTkuNiAyNTEuNWMtMS4yIDEuMyAyLjggNi44IDggNi44IDguNi0xIDE2LjItNS44IDIzLjItMTguNmEzMyAzMyAwIDAgMCA1LjMtMTQuMiAzMTcgMzE3IDAgMCAwLTUuOC03Mi40Yy0uMy0yIDAtNC40LjItNSAuNi0uNyAyLjUgMCAzLjUtMS43IDEuNS0xLjUtNC0xNC03LTE4LjctMS0yLjItMS41LTMuNi0zLjMuMmEyNyAyNyAwIDAgMC0zIDEzLjZjNC4xIDI4LjUgNS40IDUzLjQgOCA4MS45LjMgMi44LS4xIDYuOC0yIDguNGE4MC4yIDgwLjIgMCAwIDEtMjcuMSAxOS43bTExNi41LS4xYy02LjIgMy42LTYuMiA3LjctMS4yIDcuOCA4LjYtMSAxOC44LTEuNyAyNS44LTEyLjNhNDEgNDEgMCAwIDAgNC4yLTE2IDMwMyAzMDMgMCAwIDAtNC43LTcxLjRjLS4yLTItMS4xLTYuNy0uOC03LjMuNi0xLjQgMy40LjEgNC40LTEuNSAxLjQtMS41LTcuMy0xMi43LTEwLjQtMTcuNS0xLTIuMi0xLjQtMy42LTMuMy4yYTIyLjMgMjIuMyAwIDAgMC0xLjggMTMuNmM0LjYgMzEgOCA1NC4yIDguNyA4MS42LS40IDIuNi0uNSA0LTEuNyA3LjMtMi43IDMuNC01LjcgNy44LTguNSA5LjktMi44IDItOC44IDQtMTAuNyA1LjYiLz4KICAgIDxwYXRoIGZpbGw9IiNmZmYiIGQ9Ik00MjAuNyAyMjMuN2MwLTcuMy4xLTEzLjUtLjEtMTlhMzQgMzQgMCAwIDAtMy0xMy41Yy0xLjgtNC4xLS43LTcuNC0xLjYtMTEuOC0uOC00LjQtLjYtMTEtMS44LTE2LjEtLjQtMi0xLjQtOC41LTEuMS05LjIuNS0xLjQgMi40IDAgMy40LTEuNiAxLjQtMS41LTUtMTgtOC4yLTIyLjctMS4xLTIuMS0zLjMtMS40LTUuOCAyLTIuNSAyLjMtMS42IDcuNC0uNiAxMi4zIDYuMSAzMi4zIDEwLjggNjEuNiA5LjggOTIuMy0uNCAyLjYgOS03LjggOS0xMi43bS00NS43LTQwYy0zLjktLjItMTItNy43LTE0LjQtMTJhOCA4IDAgMCAxIC40LTYuNWMxLjUtMSAzLjctMiA1LjQtMSAwIDAgMS43IDIuNCAxLjQgMi43IDIgMSAzIC41IDMuMi0uNC4xLTEuNS0uNi0yLjQtLjYtNCAuOS00LjYgNi01LjMgOC0yLjQgMS40IDEuOCAyIDUuNSAyLjEgOCAwIDEuMy0yLS4yLTMuMyAwLTEuMS40LTEuNCAxLjgtMS41IDMtLjIgMy4zLS42IDguNi0uNyAxMi41em0tNzEuOCA0OGMxLTkuOC0uNC0yNy4zLS41LTMzLjFBNDc3IDQ3NyAwIDAgMCAyOTkgMTU0Yy0xLjItOC40IDMuNC45IDIuOC00LTEuNS04LjMtNi4xLTE0LTExLjYtMjEuNS0xLjctMi41LTEuNy0zLTQuNC42LTMgNi43LS40IDExLjQuNCAxNi43IDMuOSAxNy4yIDYuMiAzMyA3LjMgNDguN2EzOTMuNCAzOTMuNCAwIDAgMSAuNCA0OWMzIC4xIDcuNi00LjcgOS4zLTExLjgiLz4KICAgIDxwYXRoIGZpbGw9IiNmZmYiIGQ9Ik00MzQgMjE2Yy02LjktMTEuNi0xNy4yLTI0LTIwLTI4LjdhNjU4IDY1OCAwIDAgMC0yOS4yLTM3LjhjLTguNS05IDQtMS41LTEuNi04LjUtNC43LTUuMS02LTYuOC0xMC4xLTkuOS0yLTEuMy0zLjItMy44LTQgLjVhODMgODMgMCAwIDAtLjIgMTEuMmMwIDEuNyAxLjggNSAzLjQgNyAyMC43IDI1LjUgNDMuNCA1MS41IDYxLjYgODQuMiAyLjYtMS4zIDEuNy0xNiAwLTE4eiIvPgogICAgPHBhdGggZmlsbD0iIzE2NWQzMSIgZD0iTTEyMi42IDE5NC43Yy0uNS45LTEuNiAyLTEuMiAzLjEuNyAxIDEuNCAxLjMgMi42IDEuMyAxLjEgMCAyLjcuMyAzLS4zLjYtLjcgMS0yIC42LTMuMy0xLjItMy00LjQtMS44LTUtLjgiLz4KICAgIDxwYXRoIGZpbGw9IiNmZmYiIGQ9Ik0zNTQuMiAzNjIuNWM5LjIuNCAxNS4yLjUgMjMuMyAxLjRsOS42LTFjMTAuNi0xIDExIDE1LjEgMTEgMTUuMSAwIDkuNS0zLjcgMTAtOC40IDExLTIuNy40LTQtMS42LTUuNS0zLjZhMTQgMTQgMCAwIDEtNyAuNGMtMy45LS4yLTcuNy0uMi0xMS41LS41LTQtLjMtNi4yLjUtMTAuMy4xLS44IDEuMy0yIDMuMS00LjQgMi42LTItLjMtNC41LTYtMy44LTEwLjUgMS41LTMuMiAxLTIuMSAxLTMuNS0zNy42LTEtNzUuNS0yLjctMTEyLjMtMi4yLTI4LjguMS01Ny4yIDEuMy04NS43IDIuNS0xNS4yLS4yLTI2LjgtMi42LTM0LjgtMTQuMy44IDAgMzguOCAyLjEgNDkuOSAxLjQgMjAuNS0uMiAzOS4zLTEuOSA2MC4yLTIuNSA0MS4yLjcgODIuMS43IDEyMy4zIDMuNi00LTIuNy00LTkgMi0xMC42LjUtLjQuOCAzLjEgMS43IDMgNC45LS4zIDIuNyA2LjMgMS43IDcuNk0xODguNiAxMzUuM2MtNi4yIDE3LjggMy42IDM3LjQgMTAuNCAzNS41IDUgMiA4LTcuNCAxMC0xNy42IDEuNS0yLjkgMi41LTMuMiAzLjItMS43LS4yIDEzLjYgMSAxNi43IDQuNSAyMC44IDcuOCA2IDE0LjMuOCAxNC44LjNsNi02LjFjMS40LTEuNSAzLjItMS41IDUuMS0uMyAxLjkgMS43IDEuNiA0LjYgNS42IDYuNiAzLjQgMS40IDEwLjUuNCAxMi4yLTIuNSAyLjItMy45IDIuOC01LjIgMy44LTYuNiAxLjYtMi4xIDQuMy0xLjIgNC4zLS41LS4zIDEuMi0xLjkgMi4zLS44IDQuNSAyIDEuNCAyLjQuNSAzLjUuMiA0LTIgNy0xMC42IDctMTAuNi4xLTMuMi0xLjctMy0yLjktMi4ybC0zLjEgMi4xYy0yIC4zLTUuNyAxLjYtNy42LTEuMy0xLjktMy40LTEuOS04LjMtMy4zLTExLjggMC0uMi0yLjYtNS41LS4yLTUuOCAxLjIuMiAzLjcuOSA0LjEtMS4yIDEuMi0yLjEtMi42LTgtNS4zLTExLTIuMy0yLjUtNS41LTIuOC04LjYtLjItMi4yIDItMS45IDQuMi0yLjMgNi4zYTkuOCA5LjggMCAwIDAgMiA4LjdjMi4yIDQuMiA2LjEgOS43IDQuOCAxNy41IDAgMC0yLjMgMy42LTYuMyAzLjEtMS43LS4zLTQuNC0xLTUuOC0xMS44LTEuMS04IC4yLTE5LjQtMy4yLTI0LjctMS4zLTMuMy0yLjItNi40LTUuMi0uOS0uOCAyLjItNC4zIDUuNS0xLjggMTIuMmEzNiAzNiAwIDAgMSAyIDE5Yy0xLjUgMi4yLTEuOCAyLjktMy43IDUtMi42IDMtNS41IDIuMi03LjcgMS4xLTItMS4zLTMuNi0yLTQuNi02LjUuMi03IC42LTE4LjUtLjctMjAuOS0xLjktMy44LTUtMi40LTYuMy0xLjJhNDcuNyA0Ny43IDAgMCAwLTExLjUgMjMuNWMtMS44IDUuOC0zLjcgNC4xLTUgMS44LTMuMi0zLTMuNS0yNi43LTcuNC0yMi44Ii8+CiAgICA8cGF0aCBmaWxsPSIjZmZmIiBkPSJNMjA3LjQgMTc0LjFjMi45LTIgMS42LTMuNCA1LjguOGE3MiA3MiAwIDAgMSA5LjIgMzEuM2MtLjIgMi42IDEuNiA0LjIgMi41IDMuNi40LTYgMTUuMS0xNC40IDI4LjYtMTUuNiAyLS41IDEtNC40IDEuMy02LjQtLjgtNy41IDQuMi0xNC4zIDExLjItMTQuOCA5LjYgMS40IDEyLjggNi41IDEzIDE0LjItMS4xIDE1LTE2LjcgMTcuNS0yNS40IDE4LjctMS4zLjUtMS45IDEuMSAwIDEuOGwzNi42LjIgMS45IDFjLjIgMS0uNi4yLTIgMi42YTI5LjUgMjkuNSAwIDAgMC0zLjcgMTEuNWMtMTAuOSAzLjYtMjIuMiA1LTMzLjYgNi41LTQgMi02IDQuNy01LjIgNy43IDEuNCAzLjMgMTAuMiA2LjcgMTAuMiA2LjggMS43IDEgMy42IDMuNS0uNSA4LjYtMTcuOC0uOC0zMS43LTguNC0zNi41LTE5LjEtMS40LTEuMS0zIDAtNCAxLjQtNyA5LTEzLjggMTctMjUuNyAyMS40LTcgMS44LTE0LjMtMS4xLTE3LjctNS43LTIuMy0yLjctMi4yLTUuNi0zLTYuMi0zLjkgMS43LTM2LjkgMTUuNy0zMi43IDkuMSA4LTguNSAyMi0xNC45IDM0LjItMjMuMy45LTIuOSAyLjUtMTIuNSA3LjMtMTUuNi4zIDAtLjcgNS42LS42IDggMCAyLS4yIDIuNy4yIDIuMi45LS41IDE1LjctMTIuMiAxNy0xNS44IDEuNC0yIC4zLTcuMi4zLTcuNC0yLjgtNy4yLTYuNy03LjgtOC4xLTExLjQtMS4zLTQuNy0uNy0xMC4xIDItMTEuNyAyLjQtMi4xIDUuMi0xLjkgNy45LjUgMyAyLjcgNS42IDggNi40IDExLjktLjUgMS41LTQtMS01LS4zYTE2IDE2IDAgMCAxIDMuNyA3LjhjMiA4LjIgMS40IDExLjQtLjYgMTYuNy02LjYgMTMuOS0xNSAxOC0yMi40IDIzLjItLjIgMC0uMyAzLjUgMi40IDUuNCAxIDEgNC45IDEuNSA5LjQgMGE1NC41IDU0LjUgMCAwIDAgMjIuMy0yMy4zIDUxIDUxIDAgMCAwLTIuNC0yMi4yYy0yLjktNi43LTYuMy0xNi4yLTYuMy0xNi40LS4xLTQuMi4yLTUuNiAyLTcuN20tOTUuOC0zOC42YzQuMiAyIDEyLjIgMS4xIDExLjgtNS43bC0uMi0zLjFjLS44LTItMy4yLTEuNS0zLjcuNS0uMi43LjMgMS44LS4zIDIuMS0uNC40LTEuNy4yLTEuNy0xLjcgMC0uNi0uNC0xLjItLjctMS42LS4yLS4yLS40LS4yLS45LS4yLS42IDAtLjYuMS0uOS42LS4xLjUtLjMgMS0uMyAxLjYgMCAuNy0uNC45LS44IDEtLjYgMC0uNSAwLTEtLjItLjItLjMtLjUtLjQtLjUtMWwtLjMtMS42Yy0uMi0uMy0uNi0uNS0xLS42LTIuMyAwLTIuNSAyLjctMi4zIDMuNy0uMi4yLS4zIDQuOSAyLjggNi4yIi8+CiAgICA8cGF0aCBmaWxsPSIjZmZmIiBkPSJNMjM1LjEgMTg3LjdjNC4yIDIgMTQuMy45IDExLjgtNS42bC0uMi0zLjJjLS45LTItMy4yLTEuNS0zLjcuNi0uMi42LjMgMS43LS40IDItLjMuNC0xLjcuMi0xLjYtMS42IDAtLjYtLjQtMS4zLS43LTEuNy0uMy0uMS0uNC0uMi0xLS4yLS41IDAtLjUuMi0uOC43LS4yLjUtLjMgMS0uMyAxLjYtLjEuNi0uNC44LS45IDEtLjUgMC0uNCAwLS44LS4zLS4zLS4zLS42LS40LS42LS45bC0uMy0xLjZjLS4yLS4zLS42LS41LTEtLjYtMi4zIDAtMi41IDIuNi0yLjQgMy42LS4xLjItLjIgNSAzIDYuMnptNzItMjEuNmM0LjIgMiAxMi4xIDEuMSAxMS44LTUuNmwtLjItMy4yYy0uOS0yLTMuMi0xLjUtMy43LjUtLjIuNy4zIDEuOC0uNCAyLjItLjMuMy0xLjcuMS0xLjYtMS44IDAtLjYtLjQtMS4yLS43LTEuNi0uMy0uMi0uNC0uMi0xLS4yLS41IDAtLjUuMi0uOC43bC0uMyAxLjVjLS4xLjctLjQgMS0uOSAxcy0uNCAwLS44LS4yYy0uMy0uMy0uNi0uNC0uNi0uOXMtLjEtMS4zLS4zLTEuN2MtLjItLjMtLjYtLjQtMS0uNS0yLjMgMC0yLjUgMi42LTIuNCAzLjYtLjEuMi0uMiA0LjkgMyA2LjJ6bTM3LjMgNTQuM2MtNy4zIDguMy00LjEgMjItMi40IDI1IDIuNCA0LjggNC4zIDcuOSA5IDEwLjMgNC4zIDMuMSA3LjcgMS4yIDkuNS0xIDQuMy00LjUgNC40LTE2IDYuNC0xOC4yIDEuNC00LjIgNS0zLjUgNi43LTEuNmExNi41IDE2LjUgMCAwIDAgNi4yIDUuM2M0IDMuNSA4LjggNC4yIDEzLjYgMSAzLjItMS45IDUuMy00LjIgNy4yLTguOSAyLTUuNiAxLTMxLjYuNS00N2wtNC4yLTIxLjVjMC0uMi0uNS0xMC4yLTEtMTIuNSAwLTEtLjMtMS4zLjctMS4yIDEuMSAxIDEuMiAxIDIgMS4zIDEgLjIgMi0xLjcgMS4zLTMuM2wtMTAtMTguNmMtLjgtLjgtMS45LTEuNi0zLjIuMmE3LjMgNy4zIDAgMCAwLTIuNCA1LjVjLjMgNC40IDEgOC45IDEuMyAxMy4zbDQgMjIuNmMxLjMgMTYgMS42IDI5LjIgMi45IDQ1LjMtLjIgNi44LTIuMyAxMi43LTQuMyAxMy42IDAgMC0zIDEuNy01LS4yLTEuNS0uNi03LjQtOS45LTcuNC05LjktMy0yLjctNS0yLTcuMSAwLTYgNS44LTguNiAxNi40LTEyLjcgMjMuOC0xIDEuNy00IDMtNy4yLS4xLTguMi0xMS4zLTMuNC0yNy4zLTQuNC0yMy4yTTMwOSAxMjYuN2MzLjggMS41IDYuNCA5LjIgNS42IDEzLS44IDQuNS0yLjggOS41LTQuMiA4LjktMS42LS42IDEtNC42LS41LTguOC0uOC0yLjgtNi03LjgtNS40LTkuMi0xLTMuMSAyLjItNC41IDQuNS00eiIvPgogICAgPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTM1Ni42IDIyNWMuNy05LjItLjYtMTQuOC0uOC0yMC4ycy02LjEtNDYuNi03LjMtNTAuNmMtMS41LTcuOCA1LjctMSA0LjktNS42LTIuNS01LjYtOC42LTEzLjktMTAuNS0xOC44LTEuMi0yLS43LTQtMy4zLS41YTQyLjMgNDIuMyAwIDAgMC0yLjMgMTkuMmM2LjIgMzIuMyAxMi41IDU5LjEgMTEuNSA4OS44IDMgMCA2LjMtNi43IDcuOC0xMy4zbTY0LjQtODUuM2MzLjUgMS43IDUuNSAxMS4zIDUuMSAxNC0uNyA1LTIuNSAxMC40LTMuOCA5LjctMS41LS42LjMtNy40LS40LTkuNS0uOC0zLTUuNS04LjQtNS0xMC0xLTMuNCAyLTQuOCA0LjEtNC4ybS0yNTUuNyA2Ny45YzMuMyAxLjMgNS4zIDguMyA1IDEwLjMtLjggMy43LTIuNSA3LjctMy44IDcuMS0xLjMtLjQuMy01LjQtLjMtNy0uMy0zLjctNC45LTUuNy00LjgtNy4zLS44LTMgMi0zLjUgNC0zLjF6Ii8+CiAgICA8cGF0aCBmaWxsPSIjMTY1ZDMxIiBkPSJNMjQ0LjkgMjE4LjJjNC4yLjIgNi4zIDMuNiAyLjQgNS00IDEuMy03LjcgMi40LTcuOCA4IDEuNSA4LTIgNS4yLTQgNC4yLTIuNC0xLjgtOS4yLTYtMTAuMi0xNS0uMS0yLjEgMS42LTQgNC4zLTQgNCAxLjEgMTAgMS4yIDE1LjMgMS44Ii8+CiAgICA8cGF0aCBmaWxsPSIjZmZmIiBkPSJNNzcuNCAxMjQuNGM0LjggMS40IDUuMSA4LjYgNC44IDEwLjctLjcgMy44LTIuNCA3LjktMy42IDcuNC0xLjQtLjUgMC01LjctLjctNy4zLS43LTIuMi00LjgtNi40LTQuNC03LjYtLjktMi41IDItMy43IDMuOS0zLjJtOTUuOSAzMy42Yy0zLjggMi01LjIgOC0yLjkgMTEuNiAyLjIgMyA1LjYgMS45IDYgMS45IDMuNy40IDUuOS02LjkgNS45LTYuOXMuMS0yLTQuMiAxLjljLTEuOS4zLTItLjQtMi41LTEuNGE5IDkgMCAwIDEgLjUtNS43Yy43LTEuOC0uNy0yLjYtMi44LTEuNG0yOC0zNi40Yy0yIDEuMy01LjcgNS4yLTUuOCA5LjYtLjEgMi41LS42IDIuNSAxIDQgMS4zIDEuOCAyLjQgMS43IDQuOC40YTUuMSA1LjEgMCAwIDAgMi4zLTMuNGMuNi0yLjgtMyAxLjQtMy40LTEuOC0uOC0zIDEuNS00LjIgMy43LTcgMC0yIDAtMy4zLTIuNy0xLjh6bTIyLjQgNGE1OS41IDU5LjUgMCAwIDAtMS42IDExLjFjLS42IDIuOCAzIDQgNC41LjQgMi40LTYuNSAyLjQtOS4zIDIuNi0xMi0uNy00LjMtMy42LTQuMi01LjUuNW0xNDIgNzIuM2MuNC0uNSAyMC0xNC40IDIwLTE0LjQgMi0uNyAxLjUgNy4yLjYgNy4xYTc3LjggNzcuOCAwIDAgMS0yMC43IDE0LjNjLTEgLjctMS45LTUuMyAwLTd6bTE3LjctLjJjMy41IDEuNyA0LjkgMTEuOCA0LjUgMTQuNSAwIDUuNC0zLjMgOS42LTQuNyA5LTEuNC0uNy4yLTYuNy0uNS04LjgtLjgtMy0zLjctOC41LTMuMi0xMC4xLTEtMy40IDEuOC01LjIgNC00LjZ6bS0xMTYgNDMuNGEyNiAyNiAwIDAgMSA1LjYtNC45YzItMSAzLjguOCAzLjcuNy4zIDItMS4yIDMuNy0uNyA2LjMuNCAxIC43IDIuMiAyLjYgMS44IDMuMS0yLjUgNi0yLjcgOS0yLjggMi41LjEgMi42IDQuMiAxIDQuMi01LjcgMS4yLTguMiAyLjgtMTIuMyA0LjMtMiAxLjItMy42LS4zLTMuNi0uNHMtMS4xLTEuMS0uNC0zLjdjLjItMi0uNi0zLjItMi40LTMtMS4yLjgtMi40IDEuMi0zLS4zLS4zLTEtLjQtMS42LjUtMi4ybTEzNi42IDUuNGMuOCAxIDEuNCAyLS4xIDMuOGwtMy43IDMuMmMtLjYgMS0xIDIuOCAxIDMuMyAzLjYgMSAxMi00LjUgMTItNC42IDEuNC0xIDEtMyAuOC0zLS44LS45LTIuNi0uMy0zLjgtLjUtLjYgMC0yLjUtLjItMS42LTJhMTEuNCAxMS40IDAgMCAwIDEuNi0yLjljLjUtMS4yIDAtMi0yLTIuNy0yLjEtLjQtMy0uMi01LjMgMC0xLjIuMi0xLjYuOC0xLjkgMi4zLjEgMi4zIDEuNSAyLjIgMyAzeiIvPgogICAgPHBhdGggZmlsbD0iIzE2NWQzMSIgZD0iTTI2OC4xIDE4OS43Yy0uNSAxLTIuMyAxLTQgMHMtMi43LTIuNi0yLjEtMy41IDIuMy0uOSA0IDAgMi42IDIuNiAyLjEgMy41bS04OS01My42Yy0xIC4zLTIuNC0uNi0zLTJzLS4zLTIuNi43LTIuOSAyLjMuNyAzIDIgLjMgMi43LS44IDN6TTM1NS4yIDM3NWM5LjQuNCAxOC4yIDAgMjcuNS41IDEuNyAxLjUuNSA1LS42IDQuOGwtNy44LS4zYy0uMS0zLTcuNy0yLjUtNy41LjEtNC4xLjUtNy44LS4xLTEyLS4zLTEuMi0xLjUtMS00LjIuNC00LjgiLz4KICA8L2c+Cjwvc3ZnPgo=" data-fit="whole" role="img" aria-label="Flag of Saudi Arabia"></canvas>
+<div class="big"><h2>Saudi Arabia</h2><p class="wave">Americana Hardee’s</p><p class="wave">Kudu</p><p class="wave">Restaurant operations</p></div></section>
+<section class="col bg"><canvas data-src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNjQwIiBoZWlnaHQ9IjQ4MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiBpZD0iZmxhZy1pY29ucy1xYSIgdmlld0JveD0iMCAwIDY0MCA0ODAiPgogIDxwYXRoIGZpbGw9IiM4ZDFiM2QiIGQ9Ik0wIDBoNjQwdjQ4MEgweiIvPgogIDxwYXRoIGZpbGw9IiNmZmYiIGQ9Ik0wIDB2NDgwaDE1OC40bDk3LjgtMjYuNy05Ny44LTI2LjYgOTcuNy0yNi43LTk3LjctMjYuNyA5Ny43LTI2LjYtOTcuNy0yNi43IDk3LjgtMjYuNy05Ny44LTI2LjYgOTcuNy0yNi43LTk3LjctMjYuNyA5Ny43LTI2LjYtOTcuNy0yNi43IDk3LjgtMjYuNy05Ny44LTI2LjZMMjU2LjEgODBsLTk3LjctMjYuNyA5Ny44LTI2LjZMMTU4LjMgMHoiLz4KPC9zdmc+Cg==" data-x="0.3" role="img" aria-label="Flag of Qatar"></canvas>
+<div class="big"><h2>Qatar</h2><p class="wave">Wrap and Go</p><p class="wave">Restaurant operations</p></div></section>
+<section class="col bg"><canvas data-src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNjQwIiBoZWlnaHQ9IjQ4MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB4bWxuczp4bGluaz0iaHR0cDovL3d3dy53My5vcmcvMTk5OS94bGluayIgaWQ9ImZsYWctaWNvbnMtaW4iIHZpZXdCb3g9IjAgMCA2NDAgNDgwIj4KICA8cGF0aCBmaWxsPSIjZjkzIiBkPSJNMCAwaDY0MHYxNjBIMHoiLz4KICA8cGF0aCBmaWxsPSIjZmZmIiBkPSJNMCAxNjBoNjQwdjE2MEgweiIvPgogIDxwYXRoIGZpbGw9IiMxMjg4MDciIGQ9Ik0wIDMyMGg2NDB2MTYwSDB6Ii8+CiAgPGcgdHJhbnNmb3JtPSJtYXRyaXgoMy4yIDAgMCAzLjIgMzIwIDI0MCkiPgogICAgPGNpcmNsZSByPSIyMCIgZmlsbD0iIzAwOCIvPgogICAgPGNpcmNsZSByPSIxNy41IiBmaWxsPSIjZmZmIi8+CiAgICA8Y2lyY2xlIHI9IjMuNSIgZmlsbD0iIzAwOCIvPgogICAgPGcgaWQ9ImluLWQiPgogICAgICA8ZyBpZD0iaW4tYyI+CiAgICAgICAgPGcgaWQ9ImluLWIiPgogICAgICAgICAgPGcgaWQ9ImluLWEiIGZpbGw9IiMwMDgiPgogICAgICAgICAgICA8Y2lyY2xlIHI9Ii45IiB0cmFuc2Zvcm09InJvdGF0ZSg3LjUgLTguOCAxMzMuNSkiLz4KICAgICAgICAgICAgPHBhdGggZD0iTTAgMTcuNS42IDcgMCAybC0uNiA1eiIvPgogICAgICAgICAgPC9nPgogICAgICAgICAgPHVzZSB4bGluazpocmVmPSIjaW4tYSIgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgdHJhbnNmb3JtPSJyb3RhdGUoMTUpIi8+CiAgICAgICAgPC9nPgogICAgICAgIDx1c2UgeGxpbms6aHJlZj0iI2luLWIiIHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHRyYW5zZm9ybT0icm90YXRlKDMwKSIvPgogICAgICA8L2c+CiAgICAgIDx1c2UgeGxpbms6aHJlZj0iI2luLWMiIHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHRyYW5zZm9ybT0icm90YXRlKDYwKSIvPgogICAgPC9nPgogICAgPHVzZSB4bGluazpocmVmPSIjaW4tZCIgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgdHJhbnNmb3JtPSJyb3RhdGUoMTIwKSIvPgogICAgPHVzZSB4bGluazpocmVmPSIjaW4tZCIgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgdHJhbnNmb3JtPSJyb3RhdGUoLTEyMCkiLz4KICA8L2c+Cjwvc3ZnPgo=" data-x="0.5" role="img" aria-label="Flag of India"></canvas>
+<div class="big"><h2>India</h2><p class="wave">Full stack developer</p><p class="wave">Light application developer</p></div><div class="panel"><ul><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Bootstrap</li><li>Google Sheets</li></ul></div></section>
+</main>
+<div class="skills"><h2>Operations expertise</h2><ul><li>Restaurant operations expert</li><li>Cost controller</li><li>Quality assurance inspector</li><li>P&amp;L surgical inspection</li><li>Training and development</li><li>HACCP certified</li></ul>
+<h3>Restaurant software</h3><ul><li>Crunchtime</li><li>ISP</li><li>Foodics</li></ul></div>
 <script>
-    // set profile photo: use default placeholder but allow user to upload or keep actual photo
-    const imgElement = document.getElementById('profileImg');
-    // if you have a real image URL, replace the empty string with your actual image link.
-    // For now we'll keep empty, but you can point to any hosted image.
-    const userProvidedImage = "";  // <-- paste your image URL here (if any)
-    if (userProvidedImage && userProvidedImage.trim() !== "") {
-        imgElement.src = userProvidedImage;
-    } else {
-        // generate a placeholder avatar with initials via fallback text (but we keep the img empty and will apply an elegant fallback)
-        imgElement.style.background = "linear-gradient(145deg, #2c5775, #12334a)";
-        imgElement.style.display = "flex";
-        imgElement.style.alignItems = "center";
-        imgElement.style.justifyContent = "center";
-        imgElement.style.fontSize = "3rem";
-        imgElement.style.color = "#c17b3c";
-        imgElement.alt = "M";
-        // Since image fails, we add pseudo fallback but better to display a text emoji using data
-        // We'll create a dynamic canvas fallback
-        const canvas = document.createElement('canvas');
-        canvas.width = 140;
-        canvas.height = 140;
-        const ctx = canvas.getContext('2d');
-        ctx.fillStyle = '#0f2b3d';
-        ctx.fillRect(0, 0, 140, 140);
-        ctx.fillStyle = '#c17b3c';
-        ctx.font = 'bold 65px "Inter"';
-        ctx.textAlign = 'center';
-        ctx.textBaseline = 'middle';
-        ctx.fillText('M', 70, 75);
-        canvas.style.borderRadius = '50%';
-        const fallbackUrl = canvas.toDataURL();
-        imgElement.src = fallbackUrl;
-        imgElement.style.objectFit = 'cover';
-    }
-
-    // ensure responsive touch and no scale restrictions removed (user-scalable restored)
-    // add extra class to allow fluid resizing.
-    const meta = document.querySelector('meta[name="viewport"]');
-    if(meta) meta.setAttribute('content', 'width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes, viewport-fit=cover');
-    
-    // dynamic copyright optional
-    const currentYear = new Date().getFullYear();
-    const footerNote = document.createElement('div');
-    footerNote.style.textAlign = 'center';
-    footerNote.style.fontSize = '0.7rem';
-    footerNote.style.marginTop = '32px';
-    footerNote.style.color = '#5f7f9a';
-    footerNote.innerHTML = `<i class="fas fa-copyright"></i> MUEEN ISLAM · Professional Resume · Updated ${currentYear}`;
-    document.querySelector('.resume-container').appendChild(footerNote);
+const p=document.getElementById('photo');
+const blank='data:image/svg+xml,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="#8a9a94"><circle cx="50" cy="38" r="18"/><path d="M18 90c2-40 62-40 64 0z"/></svg>');
+p.onerror=()=>{p.onerror=null;p.src=blank};
+if(p.complete&&!p.naturalWidth)p.onerror();
 </script>
-</body>
-</html>
+<section class="hob"><h2>Hobbies</h2><div class="cards"><article><h3>Reading</h3><div class="stage"><div class="art" aria-hidden="true"><div class="open"><i></i><i></i><i class="leaf" style="animation-delay:0.0s"></i><i class="leaf" style="animation-delay:0.7s"></i><i class="leaf" style="animation-delay:1.4s"></i><i class="leaf" style="animation-delay:2.0999999999999996s"></i></div></div><img src="books.jpg" alt="" onload="this.previousElementSibling.remove();this.hidden=false" onerror="this.remove()" hidden></div><ul><li>The 48 Laws of Power</li><li>Talking with Psychopaths</li><li>The Art of War</li><li>Mein Kampf</li></ul></article><article><h3>Sports</h3><div class="stage"><div class="art" aria-hidden="true"><div class="swing"><u></u><s></s></div><em></em><em style="animation-delay:1s"></em></div><img src="sports.jpg" alt="" onload="this.previousElementSibling.remove();this.hidden=false" onerror="this.remove()" hidden></div><ul><li>Jeet Kune Do</li><li>Krav Maga</li><li>Kajukenbo</li></ul></article><article><h3>Documentaries</h3><div class="stage"><div class="art" aria-hidden="true"><div class="beam"></div><div class="reel"></div><div class="reel r2"></div><div class="strip"><b>1939</b><b>1941</b><b>1944</b><b>1945</b><b>1939</b><b>1941</b><b>1944</b><b>1945</b></div></div><img src="ww2.jpg" alt="" onload="this.previousElementSibling.remove();this.hidden=false" onerror="this.remove()" hidden></div><ul><li>Nat Geo</li><li>World War II history</li></ul></article></div></section>
+<button id="pause" type="button">Pause motion</button>
+<script>
+let paused=false;
+document.getElementById('pause').onclick=e=>{paused=!paused;document.body.classList.toggle('paused',paused);e.target.textContent=paused?'Play motion':'Pause motion'};
+document.querySelectorAll('canvas').forEach(c=>{
+  const g=c.getContext('2d'),img=new Image(),cover=!!c.closest('.bg');
+  let time=0,last;
+  const draw=now=>{
+    if(last&&!paused)time+=(now-last)/220;
+    last=now;
+    const W=c.clientWidth,H=c.clientHeight;
+    if(c.width!==W||c.height!==H){c.width=W;c.height=H}
+    g.clearRect(0,0,W,H);
+    const x0=cover?0:16;
+    const fw=cover?Math.max(W,(H+60)*1.5):Math.min(W-30,(H-50)*1.5);
+    const fh=cover?H+60:fw/1.5, amp=cover?24:fh*.09;
+    const left=cover?(W-fw)*c.dataset.x:x0, span=cover?W:fw;
+    for(let i=0;i<span;i++){
+      const x=x0+i, k=cover?.35+.65*i/span:i/span, a=i*(cover?.022:11/fw)-time;
+      const y=(cover?-30:24)+Math.sin(a)*amp*k+Math.sin(a*2.3)*amp*.2*k;
+      g.drawImage(img,Math.max(0,(x-left)/fw*640),0,640/fw,480,x,y,1.5,fh);
+      const s=Math.cos(a)*.35*Math.min(1,k*2);
+      g.fillStyle=s>0?`rgba(255,255,255,${s*.5})`:`rgba(0,0,0,${-s})`;
+      g.fillRect(x,y,1,fh);
+    }
+    if(!cover){
+      g.fillStyle='#c9d6df';g.fillRect(x0-5,14,5,H-14);
+      g.beginPath();g.arc(x0-2.5,12,7,0,7);g.fillStyle='#ffd86b';g.fill();
+    }
+    requestAnimationFrame(draw);
+  };
+  img.onload=()=>requestAnimationFrame(draw);
+  img.src=c.dataset.src;
+});
+</script>
+<script>
+document.querySelectorAll('.wave').forEach(el=>{
+  let i=0;const words=el.textContent.split(' ');el.setAttribute('aria-label',el.textContent);el.textContent='';
+  words.forEach((w,n)=>{
+    const box=document.createElement('b');box.style.display='inline-block';box.ariaHidden='true';
+    for(const ch of w){const s=document.createElement('span');s.textContent=ch;s.style.animationDelay=(i++*.08-4)+'s';box.append(s)}
+    el.append(box,n<words.length-1?' ':'');
+  });
+});
+</script>
+</body></html>
